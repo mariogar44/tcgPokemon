@@ -1,3 +1,14 @@
 package com.pokeportfolio.market;
 
-public record CatalogCard(String id, String name, String setName, String imageUrl) {}
+import java.math.BigDecimal;
+
+public record CatalogCard(
+  String id,
+  String name,
+  String set,
+  String number,
+  String rarity,
+  String imageUrl,
+  BigDecimal marketPrice,
+  Double trend
+) {}
