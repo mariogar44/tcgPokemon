@@ -1,0 +1,1 @@
+package com.pokeportfolio.portfolio; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface PortfolioRepository extends JpaRepository<Portfolio,Long>{List<Portfolio> findAllByUserIdOrderByCreatedAtDesc(Long userId); Optional<Portfolio> findByIdAndUserId(Long id,Long userId);}
