@@ -1,0 +1,28 @@
+# --- Node / Angular ---
+node_modules/
+.npm
+.angular/
+dist/
+dist/portfolio/
+*.log
+npm-debug.log*
+
+# --- Java / Maven ---
+target/
+*.class
+*.jar
+*.war
+*.ear
+.classpath
+.project
+.factorypath
+.settings/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.iml
+
+# --- OS ---
+.DS_Store
+Thumbs.db
