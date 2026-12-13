@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: pokeportfolio
+      POSTGRES_USER: pokeportfolio
+      POSTGRES_PASSWORD: pokeportfolio
+    ports: ["5432:5432"]
+    volumes: ["postgres-data:/var/lib/postgresql/data"]
+volumes: { postgres-data: {} }
